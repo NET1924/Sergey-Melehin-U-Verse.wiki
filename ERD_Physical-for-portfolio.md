@@ -6,7 +6,8 @@ https://dbdiagram.io/
 
 **Исходный код**
 
-````Table role {
+````
+Table role {
   id uuid [primary key, not null, unique]
   name varchar[128] [not null]
   description text
