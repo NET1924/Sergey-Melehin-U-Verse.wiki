@@ -2,7 +2,7 @@ ERD Физическая модель проекта U-Verse
 
 https://dbdiagram.io/
 
-<img width="6000" height="3531" alt="ERD Физическая модель" src="https://github.com/user-attachments/assets/187a2417-4163-472e-bfc4-3c0006beaadc" />
+<img width="4765" height="5000" alt="ERD Физическая модель" src="https://github.com/user-attachments/assets/187a2417-4163-472e-bfc4-3c0006beaadc" />
 
 **Исходный код**
 
