@@ -61,7 +61,7 @@ Table student {
   last_name varchar[48] [not null]
   first_name varchar[48] [not null]
   middle_name varchar[48]
-  phone varchar[16] [not null, unique]
+  phone varchar[16] [unique]
   phone_verified boolean [not null, default: false]
   phone_verified_at timestamptz
   email varchar[128] [not null, unique]
@@ -69,7 +69,7 @@ Table student {
   email_verified_at timestamptz
   birthday date [not null]
   password varchar[256] [not null]
-  gender char[1] [not null, note: 'M / F']
+  gender char[1] [note: 'M / F']
   is_active boolean [not null, default: true]
   city varchar[64]
   country varchar[64]
@@ -157,8 +157,9 @@ Table homework {
 Table file {
   id uuid [primary key, not null, unique]
   name varchar[128] [not null]
-  type_file varchar[10] [not null]
+  type_file varchar[32] [not null]
   file_storage_id varchar[50] [not null]
+  mime_type varchar[64] [not null]
   lesson_id uuid [ref: > lesson.id]
   homework_id uuid [ref: > homework.id]
   teacher_application_id uuid [ref: > teacher_application.id, note: 'Дополнительные документы к заявке преподавателя']
